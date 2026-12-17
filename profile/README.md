@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/blackstoneamerica/.github/main/profile/logo.png" alt="Blackstone America" width="330"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackstoneamerica/.github/main/profile/logo-dark.png"><img src="https://raw.githubusercontent.com/blackstoneamerica/.github/main/profile/logo-light.png" alt="Blackstone America" width="330"></picture></p>
 
 <p align="center"><strong>Payments and prepaid technology since 1995</strong></p>
 
